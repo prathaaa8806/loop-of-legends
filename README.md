@@ -26,24 +26,24 @@ The platform includes both an **interactive user-facing portal** and a **compreh
 ## Features
 
 ###  User Portal
-- ** Mythic Kingdoms & Lore**: Explore legendary lands including the *Kingdom of Ember*, *Kingdom of Glacia*, *Kingdom of Syliva*, *Kingdom of Umbra*, and the *Samurai Realm*.
-- ** Interactive Realm Map**: Visual map with clickable hotspots detailing realms, territories, and secrets.
-- ** Character Archives**: Detailed profiles, lore backgrounds, factions, and statistics for legendary heroes and villains.
-- ** Episodes & Storylines**: Serialized lore chapters and episode releases.
-- ** Playable Mini-Games**: Built-in mini-game center with playable interactive experiences and release announcements.
-- ** Media Gallery & Wallpapers**: High-resolution digital art, concept paintings, and cinematics.
-- ** Atmospheric Audio & SFX**: Integrated ambient soundscapes (battle ambiances, orchestral themes, nature sounds).
-- ** Community Reviews & Support**: User review submission system, trailer feedback, and direct contact/help desk forms.
+- **Mythic Kingdoms & Lore**: Explore legendary lands including the *Kingdom of Ember*, *Kingdom of Glacia*, *Kingdom of Syliva*, *Kingdom of Umbra*, and the *Samurai Realm*.
+- **Interactive Realm Map**: Visual map with clickable hotspots detailing realms, territories, and secrets.
+- **Character Archives**: Detailed profiles, lore backgrounds, factions, and statistics for legendary heroes and villains.
+- **Episodes & Storylines**: Serialized lore chapters and episode releases.
+- **Playable Mini-Games**: Built-in mini-game center with playable interactive experiences and release announcements.
+- **Media Gallery & Wallpapers**: High-resolution digital art, concept paintings, and cinematics.
+- **Atmospheric Audio & SFX**: Integrated ambient soundscapes (battle ambiances, orchestral themes, nature sounds).
+- **Community Reviews & Support**: User review submission system, trailer feedback, and direct contact/help desk forms.
 
 ### Admin Control Panel
-- ** Secure Authentication**: Protected login, registration, password reset, and session control.
-- ** Interactive Dashboard**: High-level metrics and statistics of all website assets.
-- ** Complete CRUD Operations**:
+- **Secure Authentication**: Protected login, registration, password reset, and session control.
+- **Interactive Dashboard**: High-level metrics and statistics of all website assets.
+- **Complete CRUD Operations**:
   - Add, edit, soft-delete, and restore **Characters**.
   - Manage **Episodes**, storylines, and release schedules.
   - Manage **Games** and playable links.
   - Curate and update the **Media Gallery**.
-- ** Inquiries & Feedback Desk**: View incoming contact messages, moderate user reviews, and submit official replies.
+- **Inquiries & Feedback Desk**: View incoming contact messages, moderate user reviews, and submit official replies.
 
 ---
 
